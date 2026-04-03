@@ -1,0 +1,6 @@
+{
+    "name": "play-console",
+    "version": "0.1.0",
+    "opencli": ">=1.0.0",
+    "description": "Google Play Console commands \u2014 category, tags, privacy policy (fields not available via Developer API)"
+}

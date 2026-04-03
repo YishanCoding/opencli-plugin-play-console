@@ -1,0 +1,6 @@
+{
+  "name": "opencli-plugin-play-console",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Google Play Console opencli plugin — category, tags, privacy policy"
+}
